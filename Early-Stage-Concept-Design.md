@@ -51,9 +51,7 @@ Not sure whether to do just mobility classes or combine mobility classes with st
 
 Boss-wise, I think the players should feel like they are fighting titans in AOT. Some of the teamwork required would probably feel like moving in Destiny (vague, I know).
 
-## * Terraria-Style
-
-* Not sure whether to do just mobility classes or combine mobility classes with standard rpg classes
+## Terraria-Style
 
 This could be similar to the abilities in the MMO, but this would allow for a lot more creative ideas and probably less need for competitive balancing. This would require the most ideas to fully flex out the game
 
