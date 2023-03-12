@@ -24,6 +24,8 @@ Not much here, but I think this would probably want to be a heavier class. It sh
 
 * I want to do a level that feels like the gravity in Angry Birds Space.
 
+* I want the game to feel faster-paced (unless there's some Metroidvania-style exploring).
+
 ## Enemies
 
 
@@ -37,17 +39,17 @@ This would be like Temple Run or Flappy Bird. Probably not what I will do.
 
 ## Pure Platformer
 
-The original idea. However, I think I would rather mix in some RPG elements. I would probably go a bit more for a metroidvania-style game over pure Celeste.
+The original idea. However, I think I would rather mix in some RPG elements. I would probably go a bit more for a Metroidvania-style game over pure Celeste.
 
 ## RPG
 
-* Not sure whether to do just mobility classes or combine mobility classes with standard rpg classes
+* Not sure whether to do just mobility classes or combine mobility classes with standard RPG classes
 
 * Mix mobility techniques with 
 
 ## MMO
 
-Not sure whether to do just mobility classes or combine mobility classes with standard rpg classes
+Not sure whether to do just mobility classes or combine mobility classes with standard RPG classes
 
 Boss-wise, I think the players should feel like they are fighting titans in AOT. Some of the teamwork required would probably feel like moving in Destiny (vague, I know).
 
