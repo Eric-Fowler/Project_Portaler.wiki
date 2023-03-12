@@ -6,6 +6,8 @@ Let's check back in on this later.
 
 ## Mobility
 
+### Grapple Hook
+
 ### Glider/Airplane
 
 * The front of the airplane is made of rubber so it can bounce
